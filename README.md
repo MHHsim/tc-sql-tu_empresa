@@ -1,2 +1,2 @@
-# tc-sql-tu_empresa
+# tc-sql-Novarix Data
 Team Challenge SQL – Proyecto grupo M004
